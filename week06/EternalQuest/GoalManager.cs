@@ -58,10 +58,6 @@ public class GoalManager
         }
     }
 
-    public void DisplayPlayerInfo() { }
-
-    public void ListGoalNames() { }
-
     public void ListGoalDetails()
     {
         int i = 0;
