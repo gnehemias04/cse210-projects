@@ -2,7 +2,7 @@ using System;
 
 class ActivityManager
 {
-    private List<Activity> activities = new List<Activity>();
+    private List<Activity> _activities = new List<Activity>();
     public void Start()
     {
         RunningActivity running = new RunningActivity(30, DateTime.Parse("12/1/2026"), "Running", 10);
@@ -11,11 +11,11 @@ class ActivityManager
 
         SwimmingActivity swimming = new SwimmingActivity(15, DateTime.Parse("12/7/2026"), "Swimming", 17);
 
-        activities.Add(running);
-        activities.Add(cycling);
-        activities.Add(swimming);
+        _activities.Add(running);
+        _activities.Add(cycling);
+        _activities.Add(swimming);
 
-        foreach (Activity activity in activities)
+        foreach (Activity activity in _activities)
         {
             Console.WriteLine(activity.GetSummary());
         }
